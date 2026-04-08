@@ -21,7 +21,7 @@ A real-time network intrusion detection system built using Python, Scapy, and Ma
 ## ⚙️ Setup
 
 ```
-git clone https://github.com/YOUR_USERNAME/real-time-ids.git
+git clone https://github.com/0xDev-Mn/real-time-ids.git
 cd real-time-ids
 
 python3 -m venv venv
